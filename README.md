@@ -6,7 +6,7 @@
 
 
 
-SENDEGRAM; insanların bilgi paylaşabileceği, iletişim kurabileceği ve sosyal etkileşimde bulunabileceği bağımsız bir sosyal platform projesidir.
+SENDEGRAM; insanların bilgi paylaşabileceği, iletişim kurabileceği ve sosyal etkileşimde bulunabileceği bağımsız bir sosyal platformdur.
 
 
 
@@ -14,23 +14,29 @@ SENDEGRAM; insanların bilgi paylaşabileceği, iletişim kurabileceği ve sosya
 
 
 
-Kullanıcılar için sade, güvenli ve kullanıcı dostu bir sosyal ağ deneyimi oluşturmak.
+Sade, güvenli ve kullanıcı dostu bir sosyal ağ deneyimi sunmak.
 
 
 
-\## Geliştirilen Özellikler
+\## Mevcut Geliştirme
 
 
 
-\- Kullanıcı kayıt ve giriş sistemi
+\- Kullanıcı kayıt ve giriş altyapısı
 
-\- Kullanıcı profilleri
+\- Kullanıcı profili altyapısı
 
-\- Gönderi paylaşımı
+\- Gönderi paylaşım altyapısı
+
+
+
+\## Geliştirme Yol Haritası
+
+
 
 \- Takip sistemi
 
-\- Beğeni ve yorum sistemi
+\- Beğeni ve yorumlar
 
 \- Keşfet alanı
 
@@ -40,11 +46,15 @@ Kullanıcılar için sade, güvenli ve kullanıcı dostu bir sosyal ağ deneyimi
 
 \- Bildirimler
 
-\- Yönetici ve içerik denetimi
+\- Yönetici paneli
+
+\- Şikâyet ve spam yönetimi
+
+\- Mobil uygulama
 
 
 
-\## Teknoloji
+\## Teknolojiler
 
 
 
@@ -64,11 +74,11 @@ Kullanıcılar için sade, güvenli ve kullanıcı dostu bir sosyal ağ deneyimi
 
 
 
-SENDEGRAM aktif geliştirme aşamasındadır. Yeni özellikler aşamalı olarak geliştirilecek ve test edilecektir.
+SENDEGRAM aktif geliştirme aşamasındadır. Yeni özellikler aşamalı olarak geliştirilecek, test edilecek ve kullanıma sunulacaktır.
 
 
 
-\## Alan Adı
+\## Resmî Web Sitesi
 
 
 
